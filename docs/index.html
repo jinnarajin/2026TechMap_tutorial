@@ -1951,7 +1951,9 @@ func configureSphereForInteraction(
 </template>
 
 <template id="c-manip" data-name="SphereInteractionManager.swift">
++import SwiftUI
 +import RealityKit
++import Combine
 +
 +@MainActor
 +final class SphereInteractionManager: ObservableObject {
@@ -1969,7 +1971,9 @@ func configureSphereForInteraction(
 </template>
 
 <template id="c-manipprops" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -1992,7 +1996,6 @@ final class SphereInteractionManager: ObservableObject {
 +
 +    private var selectedSphere: ModelEntity?
 +    private var subscriptions: [EventSubscription] = []
-+    let overlapSystem = SphereOverlapSystem()
 +
 +    // MARK: - Selection
 +
@@ -2008,7 +2011,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-events" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2031,7 +2036,6 @@ final class SphereInteractionManager: ObservableObject {
 
     private var selectedSphere: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 +
 +    // MARK: - Setup
 +
@@ -2067,7 +2071,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-handlers" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2090,7 +2096,6 @@ final class SphereInteractionManager: ObservableObject {
 
     private var selectedSphere: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -2136,7 +2141,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-handlersend" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2159,7 +2166,6 @@ final class SphereInteractionManager: ObservableObject {
 
     private var selectedSphere: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -2382,7 +2388,9 @@ extension RGBColor {
 </template>
 
 <template id="c-clone" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2405,7 +2413,6 @@ final class SphereInteractionManager: ObservableObject {
 
     private var selectedSphere: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -2481,7 +2488,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-cloneuse" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2504,7 +2513,6 @@ final class SphereInteractionManager: ObservableObject {
 
     private var selectedSphere: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -2911,7 +2919,9 @@ private func makeSphericalRimMesh(
 </template>
 
 <template id="c-attachrim" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -2935,7 +2945,6 @@ final class SphereInteractionManager: ObservableObject {
     private var selectedSphere: ModelEntity?
 +    private var selectionRim: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -3220,7 +3229,9 @@ final class SphereOverlapSystem {
 </template>
 
 <template id="c-overlaptarget" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -3244,7 +3255,6 @@ final class SphereInteractionManager: ObservableObject {
     private var selectedSphere: ModelEntity?
     private var selectionRim: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -3366,7 +3376,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-synctargets" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -3390,7 +3402,7 @@ final class SphereInteractionManager: ObservableObject {
     private var selectedSphere: ModelEntity?
     private var selectionRim: ModelEntity?
     private var subscriptions: [EventSubscription] = []
-    let overlapSystem = SphereOverlapSystem()
++    let overlapSystem = SphereOverlapSystem()
 
     // MARK: - Setup
 
@@ -3524,7 +3536,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-synctargetsadd" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -3714,7 +3728,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-mixedsphere" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -3910,7 +3926,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-pullmixed" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -4120,7 +4138,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-pullfollow" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -5359,6 +5379,7 @@ struct RightHandWristRollSample {
 <template id="c-handtracking" data-name="HandTrackingManager.swift">
 +import ARKit
 +import SwiftUI
++import Combine
 +
 +@MainActor
 +final class HandTrackingManager: ObservableObject {
@@ -5382,6 +5403,7 @@ struct RightHandWristRollSample {
 <template id="c-handstart" data-name="HandTrackingManager.swift">
 import ARKit
 import SwiftUI
+import Combine
 
 @MainActor
 final class HandTrackingManager: ObservableObject {
@@ -5424,6 +5446,7 @@ final class HandTrackingManager: ObservableObject {
 <template id="c-handanchors" data-name="HandTrackingManager.swift">
 import ARKit
 import SwiftUI
+import Combine
 
 @MainActor
 final class HandTrackingManager: ObservableObject {
@@ -5473,7 +5496,9 @@ final class HandTrackingManager: ObservableObject {
 </template>
 
 <template id="c-lightselect" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -5714,7 +5739,9 @@ final class SphereInteractionManager: ObservableObject {
 </template>
 
 <template id="c-lightapply" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -6108,7 +6135,9 @@ struct ImmersiveView: View {
 </template>
 
 <template id="c-mixedlight" data-name="SphereInteractionManager.swift">
+import SwiftUI
 import RealityKit
+import Combine
 
 @MainActor
 final class SphereInteractionManager: ObservableObject {
@@ -6459,7 +6488,7 @@ final class SphereInteractionManager: ObservableObject {
     "c-overlapval": ["SphereOverlapSystem.swift — add the marked lines after the distance guard", "SphereOverlapSystem.swift — 거리 guard 뒤에 표시된 줄을 추가합니다"],
     "c-overlapstruct": ["SphereOverlapSystem.swift — add below SphereOverlapSystem", "SphereOverlapSystem.swift — SphereOverlapSystem 아래에 추가합니다"],
     "c-overlaptarget": ["SphereInteractionManager.swift — add makeOverlapTarget(for:) below createClone(from:)", "SphereInteractionManager.swift — createClone(from:) 아래에 makeOverlapTarget(for:)를 추가합니다"],
-    "c-synctargets": ["SphereInteractionManager.swift — replace the body of updateOverlaps()", "SphereInteractionManager.swift — updateOverlaps()의 본문을 교체합니다"],
+    "c-synctargets": ["SphereInteractionManager.swift — add the overlapSystem Property, then replace the body of updateOverlaps()", "SphereInteractionManager.swift — overlapSystem Property를 추가하고 updateOverlaps()의 본문을 교체합니다"],
     "c-synctargetsadd": ["SphereInteractionManager.swift — add the marked lines at the end of updateOverlaps()", "SphereInteractionManager.swift — updateOverlaps() 끝에 표시된 줄을 추가합니다"],
     "c-overlapcomp": ["OverlapVisualComponent.swift — add as a new Swift file", "OverlapVisualComponent.swift — 새 Swift 파일로 추가합니다"],
     "c-mixedsphere": ["SphereInteractionManager.swift — add createMixedSphere(from:) below makeOverlapTarget(for:)", "SphereInteractionManager.swift — makeOverlapTarget(for:) 아래에 createMixedSphere(from:)를 추가합니다"],
