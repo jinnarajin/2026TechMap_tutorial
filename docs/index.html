@@ -330,6 +330,7 @@
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>SphereComponents.swift</code></div>
       <p>The <code class="inline">RGBColorComponent</code> stores the RGB color associated
       with a sphere, keeping the color data attached to the entity itself.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'RGBColor' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-makesphere">
@@ -337,12 +338,14 @@
       <h3>Create a Sphere</h3>
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>RGBSphere.swift</code></div>
       <p>A <code class="inline">ModelEntity</code> combines a mesh and a material into a visible object. <code class="inline">makeRGBSphere</code> creates a sphere with a radius of <code class="inline">0.15</code> meters and a luminous material.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'RGBColor' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-storecolor">
       <div class="steplabel">Step 3</div>
       <h3>Store the Color on the Sphere</h3>
       <p>Attach an <code class="inline">RGBColorComponent</code> so the sphere stores its own RGB color.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;RGBColor&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'RGBColor' in scope</code>, <code class="inline">Cannot find 'makeSphereMaterial' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-rgbcolor">
@@ -350,12 +353,14 @@
       <h3>Create the RGB Colors</h3>
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>RGBColor.swift</code></div>
       <p>The <code class="inline">RGBColor</code> structure stores the red, green, and blue components separately: Red <code class="inline">(1, 0, 0)</code>, Green <code class="inline">(0, 1, 0)</code>, and Blue <code class="inline">(0, 0, 1)</code>. Keeping these values separate makes it possible to combine colors later.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'makeSphereMaterial' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-uicolor">
       <div class="steplabel">Step 5</div>
       <h3>Convert to a UIKit Color</h3>
       <p>Add a computed property that converts the stored RGB values to a <code class="inline">UIColor</code> for use by the material.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphereMaterial&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'makeSphereMaterial' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-material">
@@ -368,18 +373,21 @@
       <div class="steplabel">Step 7</div>
       <h3>Create the Glow Material</h3>
       <p><code class="inline">UnlitMaterial</code> renders the glow without scene lighting affecting its appearance. Transparent blending lets the glow fade smoothly at the edges.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeRadialGlowTexture&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot infer contextual base in reference to member &#x27;transparent&#x27;&lt;/code&gt; and similar errors. The code is still incomplete — the errors are gone by Step 10." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeRadialGlowTexture&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot infer contextual base in reference to member &#x27;transparent&#x27;&lt;/code&gt; 등. 코드가 아직 미완성이라서 그렇습니다. 단계 10까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'makeRadialGlowTexture' in scope</code>, <code class="inline">Cannot infer contextual base in reference to member 'transparent'</code> and similar errors. The code is still incomplete — the errors are gone by Step 10.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-glowtex">
       <div class="steplabel">Step 8</div>
       <h3>Set Up the Texture Drawing</h3>
       <p>Use <code class="inline">UIGraphicsImageRenderer</code> to create the glow image in memory. Set the gradient to start with the sphere's color at the center and fade to transparent at the edge.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;TextureResource&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 10." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;TextureResource&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 10까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Missing return in global function expected to return 'TextureResource'</code>. The code is still incomplete — the errors are gone by Step 10.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-glowgrad">
       <div class="steplabel">Step 9</div>
       <h3>Draw the Gradient</h3>
       <p>Create a <code class="inline">CGGradient</code> from the two colors, then draw it from the center of the image toward the edge to create a soft glow.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;TextureResource&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 10." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;TextureResource&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 10까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Missing return in global function expected to return 'TextureResource'</code>. The code is still incomplete — the errors are gone by Step 10.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-glowtexret">
@@ -472,12 +480,14 @@
       <div class="steplabel">Step 6</div>
       <h3>Subscribe to Manipulation Events</h3>
       <p>Subscribe to the manipulation events used by the app: <code class="inline">WillBegin</code>, <code class="inline">DidUpdateTransform</code>, and <code class="inline">WillRelease</code>. Forward each event to its corresponding handler.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationBegan&#x27;&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationUpdated&#x27;&lt;/code&gt; and similar errors. The code is still incomplete — the errors are gone by Step 8." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationBegan&#x27;&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationUpdated&#x27;&lt;/code&gt; 등. 코드가 아직 미완성이라서 그렇습니다. 단계 8까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Value of type 'SphereInteractionManager' has no member 'handleManipulationBegan'</code>, <code class="inline">Value of type 'SphereInteractionManager' has no member 'handleManipulationUpdated'</code> and similar errors. The code is still incomplete — the errors are gone by Step 8.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-handlers">
       <div class="steplabel">Step 7</div>
       <h3>Handle the Start of a Manipulation</h3>
       <p>When <code class="inline">WillBegin</code> is received, select the manipulated sphere.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationUpdated&#x27;&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationEnded&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 8." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationUpdated&#x27;&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;SphereInteractionManager&#x27; has no member &#x27;handleManipulationEnded&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 8까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Value of type 'SphereInteractionManager' has no member 'handleManipulationUpdated'</code>, <code class="inline">Value of type 'SphereInteractionManager' has no member 'handleManipulationEnded'</code>. The code is still incomplete — the errors are gone by Step 8.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-handlersend">
@@ -509,24 +519,28 @@
       <h3>Create the Selection Ring</h3>
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>SphericalSelectionRim.swift</code></div>
       <p>Create a custom white selection ring to show which sphere is selected. A <code class="inline">BillboardComponent</code> keeps the ring facing the viewer, and the ring is attached to only one sphere at a time.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphericalRimMesh&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 16." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphericalRimMesh&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 16까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'makeSphericalRimMesh' in scope</code>. The code is still incomplete — the errors are gone by Step 16.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-rimverts">
       <div class="steplabel">Step 13</div>
       <h3>Place the Ring Vertices</h3>
       <p>Model the ring as a thin flat strip. For each segment of the circle, add one vertex on the outer edge and one on the inner edge.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphericalRimMesh&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 16." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;makeSphericalRimMesh&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 16까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'makeSphericalRimMesh' in scope</code>. The code is still incomplete — the errors are gone by Step 16.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-rimmesh">
       <div class="steplabel">Step 14</div>
       <h3>Build the Ring Mesh</h3>
       <p>Generate the inner and outer vertices, then create an index array that describes how the vertices connect to form triangles.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;MeshResource&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 16." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;MeshResource&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 16까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Missing return in global function expected to return 'MeshResource'</code>. The code is still incomplete — the errors are gone by Step 16.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-rimtriangles">
       <div class="steplabel">Step 15</div>
       <h3>Connect the Vertices</h3>
       <p>Connect each pair of neighboring segments with two triangles. Together, these triangles form the surface of the ring.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;MeshResource&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 16." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Missing return in global function expected to return &#x27;MeshResource&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 16까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Missing return in global function expected to return 'MeshResource'</code>. The code is still incomplete — the errors are gone by Step 16.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-rimdesc">
@@ -572,6 +586,7 @@
         <li>Red + Blue → Magenta</li>
         <li>Green + Blue → Cyan</li>
       </ul>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;RGBColor&#x27; has no member &#x27;normalized&#x27;&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 2." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Value of type &#x27;RGBColor&#x27; has no member &#x27;normalized&#x27;&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 2까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Value of type 'RGBColor' has no member 'normalized'</code>. The code is still incomplete — the errors are gone by Step 2.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-normalize">
@@ -585,18 +600,21 @@
       <h3>Detect Overlapping Spheres</h3>
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>SphereOverlapSystem.swift</code></div>
       <p><code class="inline">SphereOverlapSystem</code> checks the movable spheres for overlapping pairs. It compares positions in world space so every sphere is measured in the same coordinate space. Start with the overlap distance and an array to store the results.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'SphereOverlap' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-overlaploop">
       <div class="steplabel">Step 4</div>
       <h3>Compare Every Pair</h3>
       <p>Check each unique pair of spheres once and measure the distance between their world-space positions. If the distance is greater than or equal to the overlap threshold, skip that pair.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'SphereOverlap' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-overlapval">
       <div class="steplabel">Step 5</div>
       <h3>Create the Overlap Result</h3>
       <p>For each overlapping pair, read both colors, calculate their mixed color, and create a <code class="inline">SphereOverlap</code> containing the midpoint and pair key. The pair key identifies the two spheres that produced the overlap, so the same overlap can be found again later.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find type &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;, &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;SphereOverlap&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find type 'SphereOverlap' in scope</code>, <code class="inline">Cannot find 'SphereOverlap' in scope</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-overlapstruct">
@@ -729,6 +747,7 @@
       <h3>Create the Dial Controller</h3>
       <div class="newfile">＋ <span class="newfile-label">New file:</span> <code>RightHandLightDialController.swift</code></div>
       <p>Use two closures to choose the sphere to control and apply the calculated intensity. Store smoothed values so small changes in hand tracking do not cause sudden changes in brightness.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Class &#x27;RightHandLightDialController&#x27; has no initializers&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 6." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Class &#x27;RightHandLightDialController&#x27; has no initializers&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 6까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Class 'RightHandLightDialController' has no initializers</code>. The code is still incomplete — the errors are gone by Step 6.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-dialinit">
@@ -741,24 +760,28 @@
       <div class="steplabel">Step 7</div>
       <h3>Read the Right Hand</h3>
       <p>Process only tracked right-hand anchors. Read the wrist orientation and convert it into a brightness value. Continue only when all five fingers are extended and a target sphere is available.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;RightHandWristRollSample&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 11." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;RightHandWristRollSample&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 11까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'RightHandWristRollSample' in scope</code>. The code is still incomplete — the errors are gone by Step 11.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-wristapply">
       <div class="steplabel">Step 8</div>
       <h3>Smooth and Apply the Intensity</h3>
       <p>Smooth the brightness toward the latest hand-tracking value to reduce small changes between frames. Map the smoothed <code class="inline">0...1</code> value to the sphere's intensity range, then apply it to the target sphere.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;RightHandWristRollSample&#x27; in scope&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 11." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Cannot find &#x27;RightHandWristRollSample&#x27; in scope&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 11까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Cannot find 'RightHandWristRollSample' in scope</code>. The code is still incomplete — the errors are gone by Step 11.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-wristsample">
       <div class="steplabel">Step 9</div>
       <h3>Read the Wrist Joint</h3>
       <p>A <code class="inline">HandAnchor</code> contains a hand skeleton with tracked joints such as the wrist and finger joints. Read the wrist joint and convert its transform to world space so the controller can use its position and orientation.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Return from initializer without initializing all stored properties&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 11." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Return from initializer without initializing all stored properties&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 11까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Return from initializer without initializing all stored properties</code>. The code is still incomplete — the errors are gone by Step 11.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-palmnormal">
       <div class="steplabel">Step 10</div>
       <h3>Read the Palm Direction</h3>
       <p>Use the wrist joint's local Y axis as the palm-facing direction. Compare it with the world up direction using a dot product. As the palm rotates from facing down to facing up, the resulting value moves from low to high.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Return from initializer without initializing all stored properties&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 11." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Return from initializer without initializing all stored properties&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 11까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Return from initializer without initializing all stored properties</code>. The code is still incomplete — the errors are gone by Step 11.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-fingers">
@@ -802,6 +825,7 @@
       <div class="steplabel">Step 17</div>
       <h3>Choose the Sphere to Control</h3>
       <p>Create the <code class="inline">HandTrackingManager</code> and the <code class="inline">RightHandLightDialController</code> in <code class="inline">ImmersiveView</code>. When the controller asks which sphere to control, return the selected sphere when one exists. Otherwise, return the movable sphere closest to the wrist.</p>
+      <p class="note errnote i18n" data-en="&lt;strong&gt;Expect an error here:&lt;/strong&gt; Xcode shows &lt;code class=&quot;inline&quot;&gt;Expected &#x27;}&#x27; in struct&lt;/code&gt;. The code is still incomplete — the errors are gone by Step 18." data-ko="&lt;strong&gt;이 단계에서는 오류가 표시됩니다:&lt;/strong&gt; &lt;code class=&quot;inline&quot;&gt;Expected &#x27;}&#x27; in struct&lt;/code&gt;. 코드가 아직 미완성이라서 그렇습니다. 단계 18까지 진행하면 오류가 사라집니다."><strong>Expect an error here:</strong> Xcode shows <code class="inline">Expected '}' in struct</code>. The code is still incomplete — the errors are gone by Step 18.</p>
       <div class="mobilecode"></div>
     </div>
     <div class="step" data-code="c-connectlifecycle">
@@ -1051,7 +1075,7 @@ func makeRGBSphere(
 <template id="c-rgbcolor" data-name="RGBColor.swift">
 +import UIKit
 +
-+struct RGBColor: Codable {
++struct RGBColor {
 +
 +    let red: Float
 +    let green: Float
@@ -1076,7 +1100,7 @@ func makeRGBSphere(
 <template id="c-uicolor" data-name="RGBColor.swift">
 import UIKit
 
-struct RGBColor: Codable {
+struct RGBColor {
 
     let red: Float
     let green: Float
@@ -2277,7 +2301,7 @@ struct ImmersiveView: View {
 <template id="c-mix" data-name="RGBColor.swift">
 import UIKit
 
-struct RGBColor: Codable {
+struct RGBColor {
 
     let red: Float
     let green: Float
@@ -2329,7 +2353,7 @@ struct RGBColor: Codable {
 <template id="c-normalize" data-name="RGBColor.swift">
 import UIKit
 
-struct RGBColor: Codable {
+struct RGBColor {
 
     let red: Float
     let green: Float
@@ -6418,7 +6442,7 @@ final class SphereInteractionManager: ObservableObject {
       checkKo: ["Immersive Space을 열면 빛나는 RGB 구 3개가 한 줄로 보입니다.", "구는 제자리에 있고 화면에는 보이지만, 아직 움직일 수 없습니다."]
     },
     s4: {
-      concept: ["Entity–Component thinking", "The entity is the sphere itself; RGBColorComponent stores its color, InputTargetComponent allows input, CollisionComponent defines the hittable shape, and ManipulationComponent enables movement.", "Entity–Component 사고방식", "Entity는 구 자체이고, RGBColorComponent는 색상, InputTargetComponent는 입력 가능 여부, CollisionComponent는 터치 영역, ManipulationComponent는 이동 동작을 담당합니다."],
+      concept: ["The Entity–Component model", "The entity is the sphere itself; RGBColorComponent stores its color, InputTargetComponent allows input, CollisionComponent defines the hittable shape, and ManipulationComponent enables movement.", "Entity–Component 구조", "Entity는 구 자체이고, RGBColorComponent는 색상, InputTargetComponent는 입력 가능 여부, CollisionComponent는 터치 영역, ManipulationComponent는 이동 동작을 담당합니다."],
       goal: ["What you will make", "Selectable RGB spheres that create movable copies while the originals remain fixed.", "이번 Section에서 만들 것", "원본은 고정된 채 이동 가능한 복제본을 만들어 조작할 수 있는 RGB 구를 만듭니다."],
       check: ["Starting an interaction on an original sphere creates a movable copy with a white selection ring around it.", "The original RGB spheres remain at their starting positions."],
       checkKo: ["원본 구를 조작하기 시작하면 이동 가능한 복제본이 생기고 그 주위에 흰색 선택 링이 표시됩니다.", "원본 RGB 구 3개는 시작 위치에 그대로 남아 있습니다."]
